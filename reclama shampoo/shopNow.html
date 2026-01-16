@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style2.css">
+<!-- Minimal Apple Pay button styling (fallback for browsers that don't support -apple-pay-button appearance) -->
+<style>
+    .apple-pay-btn {
+        display: inline-block;
+        -webkit-appearance: -apple-pay-button;
+        -apple-pay-button-type: buy;
+        -apple-pay-button-style: black;
+        height: 44px;
+        padding: 0 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        vertical-align: middle;
+    }
+    /* Fallback appearance for non-Safari browsers */
+    .apple-pay-fallback {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: #000;
+        color: #fff;
+        font-weight: 600;
+        height: 44px;
+        padding: 0 18px;
+        border-radius: 6px;
+    }
+</style>
+</head>
+<body>
+    <h1>Shop Now</h1>
+<h1>
+    Welcome to the Shop Now page!
+</h1>
+<h1>card number</h1>
+<input type="text" class="search-box" placeholder="Enter card number">
+<h2>cardholder name</h2>
+<input type="text" class="search-box" placeholder="Enter cardholder name">
+<h1>expiration date</h1>
+<input type="text" class="search-box" placeholder="Enter expiration date">
+<h1>cvv</h1>
+<input type="text" class="search-box" placeholder="Enter cvv">
+<button>PAY NOW</button> <Button>Cancel</Button>
+<h2>choose your payment method</h2>
+<!-- Google Pay button will be rendered into this container -->
+<div id="container" style="width: 538px; height: 51px;"></div>
+
+<!-- Load Google Pay JS client -->
+<script async src="https://pay.google.com/gp/p/js/pay.js"></script>
+<!-- Your app JS that initializes Google Pay and Apple Pay -->
+<!-- Apple Pay container: JS will insert the button here if Apple Pay is available -->
+<div id="apple-pay-container"></div>
+<script src="min.js"></script>
+</body>
+</html>

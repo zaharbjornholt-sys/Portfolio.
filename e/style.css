@@ -1,0 +1,37 @@
+/* Main site styles */
+/* Body background matches the inline background used in Ommeg.html */
+body {
+	background-color: #ccd6e7;
+	font-family: Verdana, Arial, sans-serif;
+	margin: 0;
+}
+
+/* Navbar color override */
+.navbar {
+	background-color: #0b3d91 !important; /* dark blue */
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-text {
+	color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+	color: #dbe9ff !important;
+}
+
+.navbar-toggler {
+	border-color: rgba(255,255,255,0.2);
+}
+
+/* Make the toggler icon visible on the dark background */
+.navbar-toggler-icon {
+	filter: invert(1) !important;
+}
+
+/* Small helpers */
+.container-fluid {
+	padding-left: 1rem;
+	padding-right: 1rem;
+}
